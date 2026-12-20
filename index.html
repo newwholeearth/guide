@@ -1,0 +1,380 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Wellbeing Economy Guide</title>
+<meta name="description" content="A searchable guide to community resources in U.S. and Canadian cities: credit unions, food co-ops, housing, health, mutual aid and more, from New Whole Earth.">
+<style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+  :root{
+    --paper:#EEEADD; --card:#FBFAF3; --ink:#1E2418; --ink-soft:#4B5142;
+    --forest:#2F5233; --forest-dim:#3E6A45; --gold:#B8842A; --brick:#9C4A3A;
+    --line:#DAD3BE; --line-soft:#E6E1CE; --focus:#2F5233;
+    --shadow: 0 1px 2px rgba(30,36,24,0.06), 0 6px 18px rgba(30,36,24,0.05);
+    --amber-bg:#F4E7C8; --amber-line:#D8B968; --amber-ink:#5C4310;
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --paper:#181D14; --card:#20261A; --ink:#EDEAE0; --ink-soft:#B7BBA9;
+      --forest:#8CC198; --forest-dim:#6FA47D; --gold:#E3B45C; --brick:#D98A76;
+      --line:#333B29; --line-soft:#2A3123; --focus:#8CC198;
+      --shadow: 0 1px 2px rgba(0,0,0,0.3), 0 8px 24px rgba(0,0,0,0.35);
+      --amber-bg:#332A11; --amber-line:#7A5E22; --amber-ink:#E8C978;
+    }
+  }
+  :root[data-theme="dark"]{
+    --paper:#181D14; --card:#20261A; --ink:#EDEAE0; --ink-soft:#B7BBA9;
+    --forest:#8CC198; --forest-dim:#6FA47D; --gold:#E3B45C; --brick:#D98A76;
+    --line:#333B29; --line-soft:#2A3123; --focus:#8CC198;
+    --shadow: 0 1px 2px rgba(0,0,0,0.3), 0 8px 24px rgba(0,0,0,0.35);
+    --amber-bg:#332A11; --amber-line:#7A5E22; --amber-ink:#E8C978;
+  }
+  *{box-sizing:border-box;}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:"Public Sans",-apple-system,"Segoe UI",sans-serif;font-size:17px;line-height:1.55;}
+  a{color:var(--forest-dim);}
+  a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible, [tabindex]:focus-visible{outline:3px solid var(--focus); outline-offset:2px;}
+  h1,h2,h3{font-family:"Fraunces",Georgia,serif; margin:0; text-wrap:balance;}
+  .wrap{max-width:760px;margin:0 auto;padding:0 24px 96px;}
+
+  .disclaimer{
+    background:var(--amber-bg); border-bottom:1px solid var(--amber-line);
+    color:var(--amber-ink); font-size:14px; padding:10px 24px;
+  }
+  .disclaimer .dwrap{max-width:760px;margin:0 auto;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;}
+  .disclaimer strong{font-weight:600;}
+  .disclaimer .report-link{
+    background:none;border:none;padding:0;margin-left:auto;
+    color:var(--amber-ink); text-decoration:underline; font:inherit; cursor:pointer;
+  }
+
+  header.mast{border-bottom:1px solid var(--line);padding:32px 0 20px;margin-bottom:26px;}
+  .eyebrow{font-family:"IBM Plex Mono",monospace;font-size:12.5px;letter-spacing:.09em;text-transform:uppercase;color:var(--gold);display:block;margin-bottom:10px;}
+  header.mast h1{font-size:clamp(28px,5vw,40px);font-weight:600;color:var(--forest);}
+  header.mast p.tag{margin:10px 0 0;color:var(--ink-soft);font-size:16px;max-width:56ch;}
+
+  .search-row{display:flex;gap:10px;margin:24px 0 6px;}
+  .search-row input{flex:1;font:inherit;font-size:16px;padding:12px 14px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);}
+  .search-row input::placeholder{color:var(--ink-soft);}
+  .count-line{font-size:13.5px;color:var(--ink-soft);margin:10px 0 0;font-family:"IBM Plex Mono",monospace;}
+
+  .country-block{margin-top:12px;}
+  .country-block + .country-block{margin-top:36px;padding-top:8px;border-top:2px solid var(--line);}
+  .country-heading{font-size:15px;color:var(--gold);text-transform:uppercase;letter-spacing:.07em;font-family:"IBM Plex Mono",monospace;font-weight:500;margin:0;}
+  .state-group{margin-top:28px;}
+  .state-group h2{font-size:13px;font-family:"IBM Plex Mono",monospace;text-transform:uppercase;letter-spacing:.08em;color:var(--ink-soft);font-weight:500;border-bottom:1px solid var(--line-soft);padding-bottom:8px;margin-bottom:12px;}
+  .city-grid{display:flex;flex-wrap:wrap;gap:8px;}
+  .city-chip{display:flex;align-items:center;gap:7px;padding:9px 14px;border-radius:20px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:15px;cursor:pointer;text-align:left;font-family:inherit;}
+  .city-chip:hover{border-color:var(--forest-dim);}
+  .city-chip .dot{width:7px;height:7px;border-radius:50%;background:var(--forest-dim);flex:none;}
+  .city-chip.stub .dot{background:var(--line);}
+  .city-chip.stub{color:var(--ink-soft);}
+  .city-chip .st{color:var(--ink-soft);font-size:13px;}
+  .empty-note{margin-top:10px;font-size:14px;color:var(--ink-soft);}
+  footer.home-foot{margin-top:52px;padding-top:20px;border-top:1px solid var(--line);font-size:14px;color:var(--ink-soft);}
+
+  .back-link{display:inline-flex;align-items:center;gap:6px;font-family:"IBM Plex Mono",monospace;font-size:13px;background:none;border:none;cursor:pointer;color:var(--forest-dim);padding:0;margin-bottom:20px;}
+  .city-hero h1{font-size:clamp(30px,6vw,44px);color:var(--forest);font-weight:600;}
+  .city-hero .state-line{font-family:"IBM Plex Mono",monospace;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--gold);margin-bottom:6px;display:block;}
+  .city-hero .profile{font-family:"Fraunces",Georgia,serif;font-style:italic;font-size:19px;line-height:1.65;color:var(--ink-soft);margin-top:14px;max-width:64ch;}
+  .city-hero .verified-line{font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.03em;color:var(--forest-dim);margin-top:10px;opacity:.75;}
+  .city-hero .actions{margin-top:16px;display:flex;gap:14px;flex-wrap:wrap;}
+  .city-hero .actions button,.city-hero .actions a{
+    text-decoration:none;display:inline-block;
+    font-family:"IBM Plex Mono",monospace;font-size:13px;background:var(--card);
+    border:1px solid var(--line);border-radius:7px;padding:7px 12px;color:var(--ink);cursor:pointer;
+  }
+  .city-hero .actions button:hover,.city-hero .actions a:hover{border-color:var(--forest-dim);}
+  .city-hero .actions a{background:var(--gold);border-color:var(--gold);color:#1E2418;font-weight:600;}
+  .city-hero .actions a:hover{filter:brightness(1.08);border-color:var(--gold);}
+
+  nav.jump{display:flex;flex-wrap:wrap;gap:6px;margin:26px 0 8px;padding:14px;background:var(--card);border:1px solid var(--line);border-radius:10px;}
+  nav.jump a{font-size:13.5px;text-decoration:none;color:var(--ink-soft);padding:5px 10px;border-radius:6px;}
+  nav.jump a:hover{background:var(--line-soft);color:var(--ink);}
+
+  section.category{margin-top:40px;scroll-margin-top:20px;}
+  section.category h2{display:flex;align-items:baseline;gap:10px;font-size:20px;font-weight:600;color:var(--forest);padding-bottom:10px;border-bottom:2px solid var(--line);margin-bottom:16px;}
+  section.category h2 .count{margin-left:auto;font-family:"IBM Plex Mono",monospace;font-size:12.5px;font-weight:400;color:var(--ink-soft);}
+
+  .org{background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);padding:18px 20px;margin-bottom:12px;}
+  .org h3{font-size:17px;font-weight:600;color:var(--ink);margin-bottom:8px;}
+  .org .row{display:flex;gap:8px;font-family:"IBM Plex Mono",monospace;font-size:13.5px;color:var(--ink-soft);margin-bottom:3px;}
+  .org .row .lbl{min-width:64px;color:var(--ink-soft);opacity:.75;flex:none;}
+  .org .row a{color:var(--forest-dim);word-break:break-word;}
+  .org p.desc, .org p.freeline{margin:8px 0 0;font-size:15px;color:var(--ink-soft);line-height:1.5;}
+
+  .note-box{margin-top:44px;padding:16px 18px;border:1px dashed var(--line);border-radius:10px;font-size:14.5px;color:var(--ink-soft);}
+
+  /* ---- report modal ---- */
+  .modal-backdrop{position:fixed;inset:0;background:rgba(20,20,15,0.45);display:flex;align-items:center;justify-content:center;padding:20px;z-index:50;}
+  .modal{background:var(--card);border:1px solid var(--line);border-radius:14px;max-width:440px;width:100%;padding:26px;box-shadow:var(--shadow);}
+  .modal h2{font-size:21px;color:var(--forest);margin-bottom:6px;}
+  .modal p.sub{font-size:14px;color:var(--ink-soft);margin:0 0 18px;}
+  .modal label{display:block;font-family:"IBM Plex Mono",monospace;font-size:12.5px;text-transform:uppercase;letter-spacing:.04em;color:var(--ink-soft);margin:14px 0 5px;}
+  .modal input, .modal textarea{width:100%;font:inherit;font-size:15px;padding:10px 12px;border:1px solid var(--line);border-radius:7px;background:var(--paper);color:var(--ink);}
+  .modal textarea{min-height:80px;resize:vertical;}
+  .modal .modal-actions{display:flex;justify-content:flex-end;gap:10px;margin-top:20px;}
+  .modal .btn-ghost{background:none;border:1px solid var(--line);border-radius:7px;padding:9px 14px;color:var(--ink-soft);cursor:pointer;font:inherit;}
+  .modal .btn-primary{background:var(--forest);border:1px solid var(--forest);border-radius:7px;padding:9px 16px;color:var(--paper);cursor:pointer;font:inherit;font-weight:600;}
+  .modal .btn-primary:disabled{opacity:.6;cursor:default;}
+  .modal .thanks{font-size:15px;color:var(--forest-dim);padding:10px 0;}
+
+  [hidden]{display:none !important;}
+</style>
+
+<div class="disclaimer" id="disclaimer-bar">
+  <div class="dwrap">
+    <span><strong>About this Guide:</strong> Made by New Whole Earth. Listings are checked by Claude (claude.ai) against current sources, with human oversight. Reader corrections are reviewed before any change.</span>
+    <a class="report-link" href="https://form.jotform.com/263465560717059" target="_blank" rel="noopener">Spot something wrong? Tell us &rarr;</a>
+  </div>
+</div>
+
+<div class="wrap">
+  <div id="view-home">
+    <header class="mast">
+      <span class="eyebrow" id="home-eyebrow"></span>
+      <h1>Wellbeing Economy Guide</h1>
+      <p class="tag">Local credit unions, food co-ops, repair shops, mutual aid, and community resources &mdash; city by city, so it's easy to shop and give locally instead of defaulting to Amazon or Walmart.</p>
+    </header>
+    <div class="search-row">
+      <input id="search" type="text" placeholder="Search for a city or state&hellip;" autocomplete="off">
+    </div>
+    <p class="count-line" id="count-line"></p>
+    <p class="empty-note" id="search-status" hidden></p>
+    <div id="state-groups"></div>
+    <footer class="home-foot">
+      Listings are rechecked on a rolling basis, a few cities a day. Found something wrong? Use the "Tell us" link at the top of the page.
+    </footer>
+  </div>
+
+  <div id="view-city" hidden></div>
+
+  <div id="view-stub" hidden>
+    <button class="back-link" onclick="showHome()">&larr; All cities</button>
+    <header class="city-hero">
+      <span class="state-line" id="stub-state"></span>
+      <h1 id="stub-name"></h1>
+      <p class="profile">This city's directory hasn't been rebuilt in the new format yet &mdash; it's queued for the audit. Once it's checked, it'll look like the live cities.</p>
+    </header>
+  </div>
+</div>
+
+
+<script>
+/* ================= Data ================= */
+const STATE_NAMES = {AK:"Alaska",AL:"Alabama",AR:"Arkansas",AZ:"Arizona",CA:"California",CO:"Colorado",CT:"Connecticut",DC:"Washington DC",FL:"Florida",GA:"Georgia",HI:"Hawaii",IA:"Iowa",ID:"Idaho",IL:"Illinois",IN:"Indiana",KS:"Kansas",KY:"Kentucky",LA:"Louisiana",MA:"Massachusetts",MD:"Maryland",ME:"Maine",MI:"Michigan",MN:"Minnesota",MO:"Missouri",MS:"Mississippi",MT:"Montana",NC:"North Carolina",ND:"North Dakota",NE:"Nebraska",NH:"New Hampshire",NJ:"New Jersey",NM:"New Mexico",NV:"Nevada",NY:"New York",OH:"Ohio",OK:"Oklahoma",OR:"Oregon",PA:"Pennsylvania",RI:"Rhode Island",SC:"South Carolina",SD:"South Dakota",TN:"Tennessee",TX:"Texas",UT:"Utah",VA:"Virginia",VT:"Vermont",WA:"Washington",WI:"Wisconsin",WV:"West Virginia",WY:"Wyoming",
+AB:"Alberta",BC:"British Columbia",MB:"Manitoba",NB:"New Brunswick",NL:"Newfoundland and Labrador",NS:"Nova Scotia",NT:"Northwest Territories",ON:"Ontario",PE:"Prince Edward Island",QC:"Quebec",SK:"Saskatchewan",YT:"Yukon"};
+
+/* All listings live in two files beside this page, which it only reads:
+   data/cities.json   - one record per city: city, state, verified, profile
+   data/listings.json - one record per listing, in display order:
+                        city, state, category, emoji, name, details
+   details is an ordered list of [label, value] pairs, shown in that order;
+   a [null, text] pair is a line of text with no label.
+   To change a listing, edit data/listings.json; do not put listings in this page. */
+let ALL_CITIES = [];
+const LIVE = {};
+async function loadData(){
+  const get = u => fetch(u).then(r => { if(!r.ok) throw new Error(u + ' ' + r.status); return r.json(); });
+  const [cities, listings] = await Promise.all([get('data/cities.json'), get('data/listings.json')]);
+  ALL_CITIES = cities.map(c => [c.city, c.state]);
+  cities.forEach(c => { LIVE[cityKey(c.city, c.state)] = {verified: c.verified, profile: c.profile, categories: []}; });
+  listings.forEach(l => {
+    const city = LIVE[cityKey(l.city, l.state)];
+    if(!city) return;
+    let cat = city.categories[city.categories.length - 1];
+    if(!cat || cat.name !== l.category){ cat = {emoji: l.emoji, name: l.category, orgs: []}; city.categories.push(cat); }
+    cat.orgs.push({name: l.name, details: l.details});
+  });
+}
+
+
+/* ================= Parsing & rendering ================= */
+function escapeHtml(s){ return (s||"").replace(/[&<>"']/g, c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c])); }
+
+function renderDetail([label, value]){
+  if(label===null) return `<p class="freeline">${escapeHtml(value)}</p>`;
+  if(/^verified$/i.test(label)) return '';
+  if(/^description$/i.test(label)) return `<p class="desc">${escapeHtml(value)}</p>`;
+  if(/^website$/i.test(label)){
+    const url = /^https?:\/\//i.test(value) ? value : 'https://'+value;
+    return `<div class="row"><span class="lbl">Website</span><a href="${url}" target="_blank" rel="noopener">${escapeHtml(value)}</a></div>`;
+  }
+  if(/^email$/i.test(label)){
+    const addr = value.split(' ')[0];
+    return `<div class="row"><span class="lbl">Email</span><a href="mailto:${addr}">${escapeHtml(value)}</a></div>`;
+  }
+  return `<div class="row"><span class="lbl">${escapeHtml(label)}</span><span>${escapeHtml(value)}</span></div>`;
+}
+
+function orgCard(o){
+  const detailHtml = o.details.map(renderDetail).join('');
+  return `<article class="org"><h3>${escapeHtml(o.name)}</h3>${detailHtml}</article>`;
+}
+
+/* ================= City list / home ================= */
+function cityKey(name,state){ return name+"|"+state; }
+function isLive(name,state){ return !!LIVE[cityKey(name,state)]; }
+
+const CA_PROVINCES = new Set(["AB","BC","MB","NB","NL","NS","NT","ON","PE","QC","SK","YT"]);
+function isCanadian(state){ return CA_PROVINCES.has(state); }
+
+function groupByState(cities){
+  const groups = {};
+  cities.forEach(([name,state])=>{ (groups[state]=groups[state]||[]).push(name); });
+  return Object.keys(groups).sort((a,b)=> (STATE_NAMES[a]||a).localeCompare(STATE_NAMES[b]||b))
+    .map(state=>({state, cities: groups[state].sort()}));
+}
+
+function renderCountryBlock(label, cities){
+  if(cities.length===0) return '';
+  const groups = groupByState(cities);
+  const stateBlocks = groups.map(g => `
+    <div class="state-group">
+      <h2>${STATE_NAMES[g.state]||g.state}</h2>
+      <div class="city-grid">
+        ${g.cities.map(name => {
+          const live = isLive(name, g.state);
+          const fn = live ? `showCity('${name.replace(/'/g,"\\'")}','${g.state}')` : `showStub('${name.replace(/'/g,"\\'")}','${g.state}')`;
+          return `<button class="city-chip${live?'':' stub'}" onclick="${fn}"><span class="dot"></span>${name}<span class="st">, ${g.state}</span></button>`;
+        }).join('')}
+      </div>
+    </div>`).join('');
+  return `<div class="country-block"><h3 class="country-heading">${label}</h3>${stateBlocks}</div>`;
+}
+
+// Some directory entries are umbrella/metro-area names covering multiple
+// actual places people are more likely to search for individually. Map
+// each such entry to the real place names it stands in for, so a search for
+// one of those finds the umbrella listing.
+const CITY_ALIASES = {
+  "Twin Cities|MN": ["minneapolis", "st. paul", "st paul", "saint paul"],
+  "Tri-Cities|WA": ["kennewick", "pasco", "richland"],
+  "Lake Tahoe|CA": ["south lake tahoe", "tahoe city", "tahoe"],
+  "Asheville|NC": ["wnc", "western north carolina"],
+};
+
+// A handful of bare queries are also exact state names, which would otherwise
+// pull up every city in that state instead of the one specific place most
+// people mean. Override those exact (not partial) queries to a single city.
+const EXACT_QUERY_OVERRIDES = {
+  "new york": "New York City|NY",
+};
+
+function finishRenderHome(filter, filtered){
+  const q = (filter||"").trim();
+  const us = filtered.filter(([,state]) => !isCanadian(state));
+  const ca = filtered.filter(([,state]) => isCanadian(state));
+  document.getElementById('state-groups').innerHTML = renderCountryBlock('United States', us) + renderCountryBlock('Canada', ca);
+  const status = document.getElementById('search-status');
+  if(q && filtered.length===0){
+    status.hidden=false;
+    status.textContent = `No city matching "${filter}" yet.`;
+  } else if(q && filtered.length===1 && !isLive(filtered[0][0], filtered[0][1])){
+    const [name,state] = filtered[0];
+    status.hidden=false;
+    status.textContent = `${name}, ${state} isn't rebuilt yet -- it's queued for the audit. Press Enter to see its placeholder page.`;
+  } else if(q && filtered.length===1 && isLive(filtered[0][0], filtered[0][1])){
+    const [name,state] = filtered[0];
+    status.hidden=false;
+    status.textContent = `${name}, ${state} is live. Press Enter to open it.`;
+  } else if(q && filtered.length>1){
+    status.hidden=false;
+    status.textContent = `${filtered.length} places match "${filter}" -- see the list below.`;
+  } else {
+    status.hidden = true;
+  }
+  return filtered;
+}
+
+function renderHome(filter){
+  const raw = (filter||"").trim().toLowerCase();
+  if(EXACT_QUERY_OVERRIDES[raw]){
+    const [oName, oState] = EXACT_QUERY_OVERRIDES[raw].split('|');
+    return finishRenderHome(filter, [[oName, oState]]);
+  }
+  // Support "City, State" / "City, ST" style queries by matching each comma-
+  // separated part against name/state/state-name independently.
+  const parts = raw.split(',').map(p=>p.trim()).filter(Boolean);
+  const q = raw; // kept for the single-field fallback and status messages below
+  const matches = ([name,state]) => {
+    const n = name.toLowerCase(), s = state.toLowerCase(), sn = (STATE_NAMES[state]||"").toLowerCase();
+    const aliases = CITY_ALIASES[cityKey(name,state)] || [];
+    const fieldsMatch = (p) => n.includes(p) || s.includes(p) || sn.includes(p) || aliases.some(a => a.includes(p));
+    if(parts.length > 1){
+      return parts.every(fieldsMatch);
+    }
+    return !q || fieldsMatch(q);
+  };
+  const filtered = ALL_CITIES.filter(matches);
+  return finishRenderHome(filter, filtered);
+}
+
+function renderCity(name, state){
+  const data = LIVE[cityKey(name,state)];
+  const categories = data.categories;
+  const el = document.getElementById('view-city');
+  el.innerHTML = `
+    <button class="back-link" onclick="showHome()">&larr; All cities</button>
+    <header class="city-hero">
+      <span class="state-line">${STATE_NAMES[state]||state}</span>
+      <h1>${escapeHtml(name)}</h1>
+      <p class="profile">${escapeHtml(data.profile)}</p>
+      ${data.verified ? `<p class="verified-line">Last verified: ${escapeHtml(data.verified)}</p>` : ''}
+      <div class="actions"><a href="https://form.jotform.com/263465560717059?textbox0=${encodeURIComponent(name + ', ' + state)}" target="_blank" rel="noopener">Report an issue with this page</a></div>
+    </header>
+    <nav class="jump" aria-label="Jump to category">
+      ${categories.map(cat => `<a href="#cat-${cat.name.replace(/[^a-z0-9]+/gi,'-')}">${cat.emoji} ${cat.name}</a>`).join('')}
+    </nav>
+    ${categories.map(cat => `
+      <section class="category" id="cat-${cat.name.replace(/[^a-z0-9]+/gi,'-')}">
+        <h2><span>${cat.emoji}</span>${cat.name}<span class="count">${cat.orgs.length} listed</span></h2>
+        ${cat.orgs.map(orgCard).join('')}
+      </section>`).join('')}
+  `;
+}
+
+function showHome(){
+  document.getElementById('view-home').hidden=false;
+  document.getElementById('view-city').hidden=true;
+  document.getElementById('view-stub').hidden=true;
+  window.scrollTo(0,0);
+}
+function showCity(name,state){
+  renderCity(name,state);
+  document.getElementById('view-home').hidden=true;
+  document.getElementById('view-city').hidden=false;
+  document.getElementById('view-stub').hidden=true;
+  window.scrollTo(0,0);
+}
+function showStub(name,state){
+  document.getElementById('stub-name').textContent = name;
+  document.getElementById('stub-state').textContent = STATE_NAMES[state]||state;
+  document.getElementById('view-home').hidden=true;
+  document.getElementById('view-city').hidden=true;
+  document.getElementById('view-stub').hidden=false;
+  window.scrollTo(0,0);
+}
+
+document.getElementById('search').addEventListener('input', e=>renderHome(e.target.value));
+document.getElementById('search').addEventListener('keydown', e=>{
+  if(e.key !== 'Enter') return;
+  const q = e.target.value.trim();
+  if(!q) return; // empty search: Enter does nothing, doesn't jump to the first city in the list
+  const filtered = renderHome(q);
+  if(filtered.length === 1){
+    const [name,state] = filtered[0];
+    if(isLive(name,state)) showCity(name,state); else showStub(name,state);
+  }
+});
+
+document.getElementById('count-line').textContent = 'Loading listings…';
+loadData().then(() => {
+  document.getElementById('home-eyebrow').textContent = `${ALL_CITIES.length} cities in the U.S. and Canada`;
+  document.getElementById('count-line').textContent = `Every listing has been checked against current sources. Each city page shows when it was last checked.`;
+  renderHome(document.getElementById('search').value);
+}).catch(err => {
+  console.error(err);
+  document.getElementById('count-line').textContent = "The listings didn't load. Please refresh the page.";
+});
+
+</script>
+
+
+</body></html>
